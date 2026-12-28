@@ -1,5 +1,23 @@
 [
   {
+    "folder": "2026-12-end-of-the-world",
+    "code": "https://github.com/amalsam/stacklor-reels/tree/main/2026-12-end-of-the-world",
+    "title": "A whole world made of code characters",
+    "date": "2026-12",
+    "summary": "One print() leaves the editor and turns into the sun, the sea, a city, the Earth and a heart. 38,000 text characters in 3D, drawn by one C++ file with no graphics library.",
+    "language": "cpp",
+    "tags": [
+      "ascii",
+      "3d",
+      "cpp",
+      "particles",
+      "creative-coding"
+    ],
+    "instagram": null,
+    "youtube": null,
+    "labs": []
+  },
+  {
     "folder": "2026-11-gravity-cpp",
     "code": "https://github.com/amalsam/stacklor-reels/tree/main/2026-11-gravity-cpp",
     "title": "Gravity particles, ported to C++",
