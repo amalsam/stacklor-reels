@@ -9,6 +9,7 @@ Want to play with these in the browser instead? Many have an interactive version
 <!-- reels:start -->
 | Date | Reel | Language | Watch | Play in browser |
 | --- | --- | --- | --- | --- |
+| 2026-12 | [A whole world made of code characters](2026-12-end-of-the-world/) | cpp | – | – |
 | 2026-11 | [Gravity particles, ported to C++](2026-11-gravity-cpp/) | cpp | – | – |
 | 2026-11 | [360,000 particles in 3D with C++](2026-11-gravity-3d-cpp/) | cpp | – | – |
 | 2026-11 | [Gravity particles in 3D with an orbit camera](2026-11-gravity-3d/) | python | – | – |

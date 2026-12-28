@@ -1,0 +1,11 @@
+{
+  "title": "A whole world made of code characters",
+  "date": "2026-12",
+  "summary": "One print() leaves the editor and turns into the sun, the sea, a city, the Earth and a heart. 38,000 text characters in 3D, drawn by one C++ file with no graphics library.",
+  "language": "cpp",
+  "tags": ["ascii", "3d", "cpp", "particles", "creative-coding"],
+  "run": "pip install -r requirements.txt && python3 make_atlas.py && g++ -O3 -march=native -ffast-math -std=c++17 -pthread reel.cpp -o reel && ./reel still 4.5 sun.ppm",
+  "instagram": null,
+  "youtube": null,
+  "labs": []
+}
